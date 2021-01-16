@@ -17,7 +17,7 @@ From the programs perspective
 
 From the architects perspective
 * _Proxamic_ documents can be created in any number of subsystems: memory, files, memory mapped io, cloud, database, etc  
-* Documents generally remain connected to their subsystems, and support indirect referencing. So once a document is obtained... an easily encapsulated transaction or traversal are generally all that is required. 
+* Documents generally remain connected to their subsystems, and support indirect referencing. So once a document is obtained... an easily encapsulated transaction or traversal are generally all that is required to modify an entire subset of data.
 * Documents support multiple views, making it easy to hide meta and out of band data without complicating data classes.
 * Proxamic supports rollback capable transactions across multiple documents.
 * Proxamic is highly performant, and designed from the start for massive scale in the cloud.
