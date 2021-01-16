@@ -1,4 +1,4 @@
-# Get rid of your mapping and serialization code NOW
+### Get rid of your mapping and serialization code NOW
 It is estimated that as much as 80% of the code written in data driven subsystems revolves around serialization, translation, synchronization, and data movement between subsystems. Proxamic eliminates all of that. 
 
 What could be accomplished with 80% more time to focus on relevant feature development?
